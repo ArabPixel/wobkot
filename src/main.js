@@ -70,6 +70,9 @@ async function load_file(src) {
 }
 
 async function main() {
+  // halt here if not cached
+  if (window.applicationCache.status != 1) return;
+
   await load_script('src/misc.js');
 
   version.init();
