@@ -4,6 +4,7 @@ CACHE:
 index.html
 src/ps4/impl.js
 src/kernel.js
+src/ps4/afterglow.js
 src/lapse.js
 src/main.js
 src/misc.js
